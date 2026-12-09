@@ -5,59 +5,52 @@
     <style>
         /* Write your CSS here */
 
-        .product-card{
-            background-color: aliceblue;
-            width: 200px;
-            padding: 10px 40px ;
-            border: 10px solid rebeccapurple;
-            border-radius: 10%;
-            box-sizing: border-box;
-            display: block;
-            margin: 20px 30px 40px 50px;
-        }
-
+       
+     .box{
+       
+        width: 100px;
+        height: 100px;
+        margin: 5px;
+        box-sizing: border-box;
+        padding-left: 45px;
+        padding-right:  calc(2*var(--Mylength));
+        display: inline-block;
+        --kk:red;
+         background-color: var(--kk);
+     }
+     :root{
+        --Mylength:30px;
+        
+     }
+     .dd{
+       --kk:red;
+       
+     }
         
     </style>
 </head>
 <body>
 
-    <h1>Featured Product</h1>
+   <div  class="dd">
 
-    <div class="product-card">
 
-        <div class="product-image">
-            Product Image
-        </div>
 
-        <h2>Wireless Headphones</h2>
+     <div class="box"> 1 </div>
 
-        <p>
-            Experience high-quality sound with comfortable
-            wireless headphones.
-        </p>
+     <div class="box"> 2</div>
 
-        <h3 class="price">₹2,499</h3>
+     <div class="box">3 </div>
 
-    </div>
-    <div class="product-card">
+     <div class="box">4</div>
 
-        <div class="product-image">
-            Product Image
-        </div>
+     <div class="box">5</div>
 
-        <h2>Wireless Headphones</h2>
 
-        <p>
-            Experience high-quality sound with comfortable
-            wireless headphones.
-        </p>
 
-        <h3 class="price">₹2,499</h3>
 
-        <a   href="jaja"   style="height: 100px;   display: block;">Link</a>
-        <img src="" alt="jaj">
 
-    </div>
+
+   </div>
 
 </body>
 </html>
