@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Align Items</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .profiles {
+            /* Apply flexbox and align-items here */
+            display: flex;
+            flex-direction: row;
+        
+            height: 550px;
+            background-color: #09c306;
+            padding: 15px;
+            flex-wrap: wrap;
+            gap: 20px;
+            row-gap: 200px;
+            align-items: baseline;
+        
+        }
+
+        .profile {
+            width: 100px;
+            background-color: blue;
+            height: 100px;
+           
+        }
+
+       
+    </style>
+</head>
+<body>
+
+    <h2>Our Team</h2>
+
+    <div class="profiles">
+        <div class="profile" style="padding-top: 20px;">Alex</div>
+        <div class="profile" style="padding-top: 40px;">John</div>
+        <div class="profile" style="align-self: flex-end;" >Sarah</div>
+    
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

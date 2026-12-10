@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Justify Content</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .header {
+            /* Apply flexbox and justify-content here */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: #03e237;
+            padding: 20px;
+            min-height: 500px;
+            
+        }
+
+        .item {
+            background-color: #7c3aed;
+            color: white;
+            padding: 15px 25px;
+            height: 50px;
+            width: 100px;
+        }
+
+        .logo {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Website Header</h2>
+
+    <div class="header">
+        <div class="item logo">MyBrand</div>
+
+        <div class="item">Home</div>
+        <div class="item">Products</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

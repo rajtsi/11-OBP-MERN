@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Comparison</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .comparison {
+            display: flex;
+           
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .product {
+            flex-basis: 300px;
+            flex-shrink: 1;
+            padding: 25px;
+            color: white;
+            text-align: center;
+        }
+
+        .product-one {
+            background-color: #2563eb;
+            flex-shrink: 0
+        }
+
+        .product-two {
+            background-color: #16a34a;
+            /* Change flex-shrink */
+            flex-shrink: 1
+        }
+
+        .product-three {
+            background-color: #ea580c;
+            /* Change flex-shrink */
+            flex-shrink: 2
+        }
+
+        .product-four {
+            background-color: #7c3aed;
+            flex-shrink: 3
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Compare Products</h2>
+
+    <div class="comparison">
+        <div class="product product-one">Product 1</div>
+        <div class="product product-two">Product 2</div>
+        <div class="product product-three">Product 3</div>
+        <div class="product product-four">Product 4</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

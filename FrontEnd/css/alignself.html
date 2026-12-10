@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Align Self</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .team {
+            /* Apply flexbox and align-items here */
+            display: flex;
+            align-items: flex-end;
+            height: 350px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .member {
+            width: 130px;
+            background-color: #0891b2;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .member:nth-child(2) {
+            /* Apply align-self */
+            align-self: center;
+        }
+
+        .member:nth-child(3) {
+            /* Apply align-self */
+            align-self: stretch;
+        }
+
+        .member:nth-child(4) {
+            /* Apply align-self */
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Our Team Members</h2>
+
+    <div class="team">
+        <div class="member">Alex</div>
+        <div class="member">John</div>
+        <div class="member">Sarah</div>
+        <div class="member">David</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

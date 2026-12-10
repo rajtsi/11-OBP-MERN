@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Wrap</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .gallery {
+            /* Apply flexbox and flex-wrap here */
+            display: flex;
+            justify-content: center;
+            
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 15px;
+        }
+
+        .product {
+            width: 180px;
+            height: 150px;
+            background-color: #db2777;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Product Gallery</h2>
+
+    <div class="gallery">
+        <div class="product" style="width: 250px;">Product 1</div>
+        <div class="product">Product 2</div>
+        <div class="product">Product 3</div>
+        <div class="product">Product 4</div>
+        <div class="product">Product 5</div>
+        <div class="product">Product 6</div>
+        <div class="product">Product 7</div>
+        <div class="product">Product 8</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
