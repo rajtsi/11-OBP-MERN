@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .dashboard {
+            /* Define your grid layout here */ 
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            grid-template-rows: 200px 1fr  200px;
+            grid-template-areas: 
+            "header header"
+            "footer footer"
+            "sidebar main";
+        }
+
+        .header {
+            background-color: #139de2;
+            color: white;
+            padding: 25px;
+            grid-area: header;
+        }
+
+        .sidebar {
+            background-color: #455a64;
+            color: white;
+            padding: 25px;
+            grid-area: sidebar;
+        }
+
+        .main {
+            background-color: #eceff1;
+            padding: 25px;
+            grid-area: main;
+        }
+
+        .footer {
+            background-color: #24c811;
+            color: white;
+            padding: 25px;
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header class="header">
+            <h2>Admin Dashboard</h2>
+        </header>
+
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Dashboard</p>
+            <p>Users</p>
+            <p>Products</p>
+            <p>Settings</p>
+        </aside>
+
+        <main class="main">
+            <h2>Welcome Admin</h2>
+            <p>Main dashboard content goes here.</p>
+        </main>
+
+        <footer class="footer">
+            <p>Dashboard Footer</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
