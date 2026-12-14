@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .gallery {
+            /* Write responsive grid CSS here */
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <img src="https://picsum.photos/id/1015/400/300" alt="Photo 1">
+        <img src="https://picsum.photos/id/1016/400/300" alt="Photo 2">
+        <img src="https://picsum.photos/id/1018/400/300" alt="Photo 3">
+        <img src="https://picsum.photos/id/1020/400/300" alt="Photo 4">
+        <img src="https://picsum.photos/id/1024/400/300" alt="Photo 5">
+        <img src="https://picsum.photos/id/1025/400/300" alt="Photo 6">
+        <img src="https://picsum.photos/id/1035/400/300" alt="Photo 7">
+        <img src="https://picsum.photos/id/1039/400/300" alt="Photo 8">
+
+    </div>
+
+</body>
+</html>

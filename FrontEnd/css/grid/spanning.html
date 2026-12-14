@@ -17,9 +17,12 @@
 
         .magazine {
             /* Define grid columns, rows and gap */
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr ;
-            grid-auto-rows: 300px;
+             display: grid;
+             
+       grid-template-columns: repeat( auto-fit,
+       minmax(200px, 1fr)  
+        );       
+    grid-auto-rows: 300px;
         }
 
         .article {
@@ -35,8 +38,8 @@
 
         .article-2 {
             background-color: #90caf9;
-            grid-column: span 2;
-            grid-row: 1/3;
+           /* // grid-column: span 2; */
+            /* //grid-row: 1/3; */
             /* Define its grid placement */
         }
 
@@ -75,18 +78,14 @@
         <div class="article article-3">
             <h2>Article 3</h2>
         </div>
-
-        <div class="article article-4">
+        <div class="article article-3">
             <h2>Article 4</h2>
         </div>
-
-        <div class="article article-5">
+        <div class="article article-3">
             <h2>Article 5</h2>
         </div>
 
-        <div class="article article-6">
-            <h2>Article 6</h2>
-        </div>
+        
 
     </div>
 
