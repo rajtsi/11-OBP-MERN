@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete Grid Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .website {
+            /* Define the main grid layout */
+
+            display: grid;
+            gap: 10px;
+
+            grid-template-columns: 1fr 3fr;
+            grid-template-areas: 
+            "header header"
+            "navigation navigation"
+            "sidebar main"
+            "featured featured"
+            "footer footer"
+            ;
+        }
+
+        .header {
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+            grid-area: header;
+        }
+
+        .navigation {
+            background-color: #546e7a;
+            color: white;
+            padding: 20px;
+             grid-area: navigation;
+        }
+
+        .sidebar {
+            
+            background-color: #cfd8dc;
+            padding: 20px;
+            grid-area: sidebar;
+        }
+
+        .main {
+          
+            background-color: white;
+            padding: 20px;
+            grid-area: main;
+        }
+
+        .featured {
+            background-color: #ffe0b2;
+            padding: 20px;
+             grid-area: featured;
+        }
+
+        .footer {
+            background-color: #263238;
+            color: white;
+            padding: 25px;
+             grid-area: footer;
+        }
+
+        .cards {
+            /* Create a responsive inner grid */
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(300px, 1fr));
+            gap: 5px;
+        }
+
+        @media (max-width:800px) {
+            .cards{
+                grid-template-columns: 1fr 2fr;
+            }
+            
+        }
+
+        .card {
+            background-color: #10bf53;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid rosybrown;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="website">
+
+        <header class="header">
+            <h1>My Website</h1>
+        </header>
+
+        <nav class="navigation">
+            Home | About | Services | Contact
+        </nav>
+
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <p>Technology</p>
+            <p>Education</p>
+            <p>Business</p>
+            <p>Entertainment</p>
+        </aside>
+
+        <main class="main">
+
+            <h2>Latest Articles</h2>
+
+            <div class="cards">
+
+                <div class="card">Article 1</div>
+                <div class="card">Article 2</div>
+                <div class="card">Article 3</div>
+                <div class="card">Article 4</div>
+
+            </div>
+
+        </main>
+
+        <section class="featured">
+            <h2>Featured Content</h2>
+            <p>Explore our featured articles and updates.</p>
+        </section>
+
+        <footer class="footer">
+            <p>Copyright 2026 My Website</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
