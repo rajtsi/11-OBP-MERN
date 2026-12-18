@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+
+       .ball{
+        height:80px;
+        width: 80px;
+        background-color:  linear-gradient(blue, purple);
+        border-radius: 50%;
+
+        animation: BallJ 2s linear 0s infinite alternate;
+       }
+
+       @keyframes BallJ {
+        0%{
+            transform: translateX(0px) translateY(0px);
+
+        }
+        10%{ transform: translateX(150px) translateY(30px);}
+        20%{ transform: translateX(300px) translateY(90px);}
+        30%{
+            transform: translateX(450px) translateY(170px);
+
+        }
+        40%{
+
+             transform: translateX(600px) translateY(340px);
+        }
+        50%{
+
+              transform: translateX(700px) translateY(500px);
+        }
+        75%{
+            transform: translateX(1050px) translateY(150px);
+
+        }
+        100%{
+
+              transform: translateX(1400px) translateY(0px);
+        }
+        
+       }
+
+    </style>
+</head>
+<body>
+    
+
+    <div class="ball"></div>
+
+
+</body>
+</html>

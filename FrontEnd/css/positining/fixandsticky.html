@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fixed and Sticky</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+
+            height: 2200px;
+        }
+
+        .navbar {
+            background: #222;
+            color: white;
+            padding: 20px;
+        
+            
+   
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .sidebar {
+            width: 200px;
+            height: 250px;
+            background: lightblue;
+            padding: 20px;
+
+            position: sticky;
+            top: 80px;
+
+            /* Sticky positioning */
+
+        }
+
+        .content {
+            flex: 1;
+            background: #eee;
+            padding: 20px;
+            min-height: 1500px;
+        }
+
+    </style>
+</head>
+<body >
+    <div  style="height: 1700px; background-color: aquamarine;">
+
+    <nav class="navbar">
+        My Website | Home | About | Contact
+    </nav>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            Sidebar Menu
+        </aside>
+
+        <main class="content">
+            <h1>Main Content</h1>
+
+            <p>Scroll down to observe positioning.</p>
+
+            <p>Add multiple paragraphs here.</p>
+            <p>Add more content here.</p>
+            <p>Add more content here.</p>
+            <p>Add more content here.</p>
+            <p>Add more content here.</p>
+
+        </main>
+
+    </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Z-Index Practice</title>
+    <style>
+        .container {
+            position: relative;
+            width: 450px;
+            height: 350px;
+            border: 2px solid black;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            position: absolute;
+            padding: 15px;
+            color: white;
+        }
+
+        .box1 {
+            background: red;
+            top: 30px;
+            left: 30px;
+
+            z-index: 3;
+
+        }
+
+        .box2 {
+            background: blue;
+            top: 80px;
+            left: 80px;
+
+            z-index: 2;
+
+        }
+
+        .box3 {
+            background: green;
+            top: 130px;
+            left: 130px;
+
+            z-index: 1;
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+
+    </div>
+
+</body>
+</html>

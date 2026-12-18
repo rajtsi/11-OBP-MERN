@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ball Playground</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f1f5f9;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    h1 {
+        margin-bottom: 40px;
+        color: #1e293b;
+    }
+
+    .playground {
+        width: 600px;
+        height: 350px;
+        background:radial-gradient(circle, red, green,white,orange,black,blue,pink);
+        border: 2px solid #cbd5e1;
+        border-radius: 12px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .ground {
+        position: absolute;
+        bottom: 30px;
+        width: 100%;
+        height: 5px;
+        background-color: #475569;
+    }
+
+    .ball {
+        width: 60px;
+        height: 60px;
+        background: radial-gradient(ellipse,
+    rgb(19, 6, 156),
+    orange,
+    rgba(255, 0, 0, 0.893),
+    black,
+    purple
+
+  );
+        border-radius: 50%;
+
+        position: absolute;
+        bottom: 35px;
+        left: 270px;
+        animation: BallM 12s ease-in-out 0s infinite;
+
+        /* Write animation properties here */
+    }
+
+    .shadow {
+        width: 70px;
+        height: 12px;
+        background-color:  blue;
+        border-radius: 50%;
+
+        position: absolute;
+        bottom: 25px;
+        left: 265px;
+        animation: moveSaddow 12s ease-in 0s infinite alternate;
+        /* Write animation properties here */
+    }
+
+    /* Write your @keyframes here */
+
+    @keyframes BallM {
+        0%{
+            transform: translateY(0px)        }
+         50%{
+            transform: translateX(265px) translateY(-127px);
+         }
+        100%{
+            transform: translateY(-255px);          
+        } 
+    }
+
+    @keyframes moveSaddow {
+        0%{
+            transform: translateX(0px) ;
+   
+        }
+
+        50%{
+                transform: translateX(265px);
+        }
+        100%
+        {
+            transform: translateX(0px) ;
+
+        }      
+    }
+
+</style>
+</head>
+
+<body>
+<h1>Ball Playground</h1>
+
+<div class="playground">
+
+    <div class="ball"></div>
+
+    <div class="shadow"></div>
+
+    <div class="ground"></div>
+
+</div>
+</body>
+</html>
+
+
+
+
+
+// background: radial-gradient(to-right   red,)
