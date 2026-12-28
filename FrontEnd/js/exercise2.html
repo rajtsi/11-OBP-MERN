@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Profile</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .profile {
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 350px;
+    }
+
+    .info {
+      color: #555;
+    }
+
+    .badge {
+      background: lightgreen;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile">
+    <h2 id="name">John Doe</h2>
+
+    <p id="description" class="info">
+      I am learning JavaScript.
+    </p>
+
+    <div id="details"></div>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+
+
+    let heading= document.getElementById('name');
+    heading.textContent="Alex Johnson";
+
+    let para= document.getElementsByClassName('info');
+    para[0].textContent="I am a Full Stack Developer.";
+
+    let det= document.getElementById('details');
+    det.innerHTML='<p>Skills: JavaScript, React, Node.js</p> <span class="badge">Verified Developer</span> ';
+  </script>
+
+</body>
+</html>
