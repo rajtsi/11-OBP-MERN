@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Details</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .product {
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product">
+    <img
+      id="productImage"
+      src="https://placehold.co/300x180?text=Shoes"
+      alt="Sports Shoes"
+      data-price="2499"
+      class="img"
+      
+    >
+
+    <h2 id="productName">Sports Shoes</h2>
+
+    <p id="output"></p>
+  </div>
+
+  <script>
+ let img=document.getElementById('productImage');
+ let outputPara=document.getElementById('output');
+
+ let dataPrice=img.getAttribute('data-price');
+ console.log(dataPrice);
+ outputPara.innerText=dataPrice;
+ img.setAttribute('data-price',99);
+console.log(img.attributes);
+   img.attributes;
+
+ console.log(img)
+
+
+  </script>
+
+</body>
+</html>

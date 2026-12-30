@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile Card</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .profile {
+      width: 300px;
+      padding: 20px;
+      background: #eee;
+      border-radius: 10px;
+    }
+
+    .dark {
+      background: #222;
+      color: white;
+    }
+
+    .highlight {
+      border: 3px solid rgb(219, 22, 29);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="profileCard" class="profile">
+    <h2 id="h">John Doe</h2>
+    <p>Frontend Developer</p>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+
+
+
+   let pcard=document.querySelector('#profileCard');
+
+   pcard.addEventListener('click', function(){
+    console.log(pcard.id);
+    pcard.id='userProfile';
+    console.log(pcard.className);
+
+   });
+
+
+   pcard.addEventListener('click', function(){
+    
+    pcard.className="profile dark";
+    pcard.classList.toggle('highlight');
+   });
+   
+
+   pcard.addEventListener("mouseenter", function () {
+    console.log("Mouse entered the card");
+});
+
+   
+    // document.getElementById('h').style.backgroundColor='red';
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Details</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .product {
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product">
+    <img
+      id="productImage"
+      src="https://placehold.co/300x180?text=Shoes"
+      alt="Sports Shoes"
+      data-price="249"
+    >
+    <h2 id="productName">Sports Shoes</h2>
+
+    <p id="output">tatat</p>
+  </div>
+
+  <script>
+
+    let outputPara=document.getElementById('output');
+
+    console.log(outputPara.textContent);
+    
+    console.log(outputPara.textContent);
+    // Write your JavaScript here
+    let img=document.getElementById('productImage');
+
+    console.log(img);
+    let src =img.getAttribute('src');
+    console.log(src);
+
+    let alt =img.getAttribute('alt');
+    console.log(alt);
+
+ 
+
+    img.setAttribute('alt',"Premium Running Shoes");
+    img.setAttribute('data-price','3999');
+     outputPara.textContent=img.getAttribute('data-price');
+    
+
+
+  </script>
+
+</body>
+</html>

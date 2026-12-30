@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Like Button</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .card {
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>My Favourite Post</h2>
+    <p>Learning JavaScript is fun!</p>
+
+    <button id="likeBtn">Like</button>
+    <p id="message">You haven't liked this post yet.</p>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+    
+
+let btn= document.querySelector('#likeBtn');
+
+
+
+
+btn.onclick=function()
+{
+    console.log('2nd func');
+}
+
+
+btn.onclick=function f1()
+{
+console.log("Button clicked!");
+document.getElementById('message').textContent="You liked This post";
+btn.textContent="Liked";
+}
+
+
+
+  </script>
+
+</body>
+</html>
