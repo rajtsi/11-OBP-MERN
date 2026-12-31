@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .student-card {
+            padding: 15px;
+            background: #dbeafe;
+            border-left: 5px solid #760822;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+
+        #submit{
+
+            margin-top: 30px;
+            border-radius: 10%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Dashboard</h2>
+        <p>Student Records</p>
+
+        <div id="studentContainer">
+            <!-- Student card should appear here -->
+        </div>
+
+
+        <button id="submit">Add Student</button>
+    </div>
+
+    <script>
+        // Write your JavaScript here
+
+
+        let btn=document.getElementById('submit');
+        btn.addEventListener('click', function(){
+             let nstudent=document.createElement('div');
+        console.log(nstudent);
+        nstudent.className='student-card';
+        nstudent.textContent="Rahul Sharma - JavaScript Student";
+        let parE= document.getElementById('studentContainer');
+        parE.appendChild(nstudent);
+        })
+
+       
+
+    </script>
+
+</body>
+</html>

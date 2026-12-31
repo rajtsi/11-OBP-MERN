@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Task Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .input-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        input, select, button {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        input {
+            flex: 1;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: #2563eb;
+            color: white;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .clear-btn {
+            background: #dc2626;
+        }
+
+        .sample-btn {
+            background: #475569;
+        }
+
+        .lists {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .category {
+            padding: 12px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+        }
+
+        h3 {
+            margin-top: 0;
+            font-size: 16px;
+        }
+
+        ul {
+            padding-left: 20px;
+            min-height: 100px;
+        }
+
+        /* Classes to be added dynamically */
+
+        .task-item {
+            padding: 9px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .pending-task {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .progress-task {
+            background: #dbeafe;
+            border-left: 4px solid #2563eb;
+        }
+
+        .completed-task {
+            background: #dcfce7;
+            border-left: 4px solid #16a34a;
+        }
+
+        .count {
+            font-weight: normal;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>My Task Manager</h2>
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task"
+            >
+
+            <select id="categorySelect">
+                <option value="pending">Pending</option>
+                <option value="progress">In Progress</option>
+                <option value="completed">Completed</option>
+            </select>
+
+            <button id="addBtn">Add Task</button>
+
+        </div>
+
+        <div class="actions">
+
+            <button class="sample-btn" id="sampleBtn">
+                Add Sample Tasks
+            </button>
+
+            <button class="clear-btn" id="clearBtn">
+                Clear All
+            </button>
+
+        </div>
+
+        <div class="lists">
+
+            <div class="category">
+
+                <h3>
+                    Pending
+                    <span class="count" id="pendingCount">(0)</span>
+                </h3>
+
+                <ul id="pendingList">
+
+
+                </ul>
+
+            </div>
+
+            <div class="category">
+
+                <h3>
+                    In Progress
+                    <span class="count" id="progressCount">(0)</span>
+                </h3>
+
+                <ul id="progressList"></ul>
+
+            </div>
+
+            <div class="category">
+
+                <h3>
+                    Completed
+                    <span class="count" id="completedCount">(0)</span>
+                </h3>
+
+                <ul id="completedList"></ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+         let tinput= document.getElementById('taskInput');
+         let cinput= document.getElementById('categorySelect');
+        let addbtn=document.getElementById("addBtn");
+        addbtn.addEventListener('click', function(){
+        console.log(cinput);
+          let taskName= tinput.value;
+          let cName=cinput.value;
+
+          if(!taskName)return;
+    
+          if(!cName)return;
+
+            
+          if(cName==='pending')
+          {
+               
+            let el= document.createElement('li');
+
+            el.textContent=taskName;
+            document.getElementById("pendingList").appendChild(el);
+
+          }
+        })
+
+    </script>
+
+</body>
+</html>

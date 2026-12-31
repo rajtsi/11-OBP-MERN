@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Tracker</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 30px;
+    }
+
+    .box {
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2></h2>
+    <button id="increaseBtn">Increase</button>
+    <button id="decreaseBtn">Decrease</button>
+  </div>
+
+  <script>
+    // Write your JavaScript here
+
+    let temp=null;
+    const diceFaces = ["⚀", "⚁", "⚂", "⚃", "⚄", "⚅"];
+    let t= document.querySelector('h2');
+
+    let Ibtn= document.getElementById('increaseBtn');
+    let dbtn= document.getElementById('decreaseBtn');
+
+    Ibtn.addEventListener('click',function(){
+
+      
+      temp= Math.floor(Math.random()*6)+1;
+
+
+      t.textContent=diceFaces[temp-1];
+
+
+    });
+    
+    
+  </script>
+
+</body>
+</html>
